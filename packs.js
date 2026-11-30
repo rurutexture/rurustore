@@ -75,7 +75,7 @@ window.PACKS = [
     },
     version: "1.21",
     resolution: "16x",
-    platform: "Java/Bedrock",
+    platform: "Java",
     downloadUrl: "https://www.mediafire.com/file/ISI_LINK",
     previews: ["img/free-1.jpg"]
   }
