@@ -63,20 +63,5 @@ window.PACKS = [
     platform: "Java",
     downloadUrl: "https://www.mediafire.com/file/ISI_LINK",
     previews: ["img/free-1.jpg"]
-  },
-    {
-    id: "huss",
-    type: "free",
-    kind: "Texture Pack",
-    name: "Huss Sound Pack",
-    desc: {
-      id: "Menambahkan suara Huss.",
-      en: "Added Huss sound."
-    },
-    version: "1.21",
-    resolution: "16x",
-    platform: "Java",
-    downloadUrl: "https://www.mediafire.com/file/ISI_LINK",
-    previews: ["img/free-1.jpg"]
   }
 ];
