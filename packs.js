@@ -6,8 +6,8 @@ window.SITE = {
     "wa-group": "https://chat.whatsapp.com/ISI_LINK_GRUP",
     discord: "https://discord.gg/ISI_LINK",
     tiktok: "https://www.tiktok.com/@rurutextures",
-    youtube: "https://www.youtube.com/@ISI_CHANNEL",
-    contact: "https://wa.me/6281234567890"
+    youtube: "https://www.youtube.com/@RuruTEXTURE",
+    contact: "https://wa.me/6285266624714"
   }
 };
 
