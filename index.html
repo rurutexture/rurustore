@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Ruru Store — Minecraft resource packs.">
+  <title>rurustore — Minecraft Texture Packs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Ruru Store home">
+        <span class="brand-mark">R</span>
+        <span class="brand-name" data-site-name>rurustore</span>
+      </a>
+      <div class="top-actions">
+        <div class="language-switch" aria-label="Language">
+          <button type="button" data-lang="id" class="is-active" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="icon-button" id="more-btn" type="button" aria-label="More links" aria-expanded="false">•••</button>
+        <nav class="more-menu" id="more-menu" hidden>
+          <a data-link="tiktok" href="#">TikTok <span>↗</span></a>
+          <a data-link="youtube" href="#">YouTube <span>↗</span></a>
+          <a data-link="contact" href="#"><span class="lang-id">Kontak</span><span class="lang-en">Contact</span><span>↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="profile-card">
+        <div class="banner-wrap">
+          <img class="banner-image" src="img/banner.jpg" alt="Ruru Store banner">
+          <div class="banner-shade"></div>
+          <span class="banner-tag">MINECRAFT RESOURCE PACKS</span>
+        </div>
+        <div class="profile-content">
+          <img class="avatar-image" src="img/icons/profil.png" alt="Ruru Store profile">
+          <div class="profile-copy">
+            <div class="profile-title-row">
+              <h1 data-site-name>rurustore</h1>
+              <span class="verified-mark" title="Store">✓</span>
+            </div>
+            <p><span class="lang-id">Texture pack Minecraft pilihanmu.</span><span class="lang-en">Minecraft texture packs, made for you.</span></p>
+          </div>
+          <div class="profile-links">
+            <a class="social-button whatsapp-button" data-link="wa-group" href="#">
+              <img src="img/icons/whatsapp.jpeg" alt="" class="social-icon-img"> WhatsApp
+            </a>
+            <a class="social-button discord-button" data-link="discord" href="#">
+              <img src="img/icons/discord.png" alt="" class="social-icon-img"> Discord
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <nav class="main-tabs" aria-label="Main navigation">
+        <button type="button" data-tab="shop" class="tab-button is-active" aria-selected="true">
+          <img src="img/icons/store.png" alt="" class="tab-icon"><span data-i18n="tab_shop">Shop</span>
+        </button>
+        <button type="button" data-tab="about" class="tab-button" aria-selected="false">
+          <img src="img/icons/info.png" alt="" class="tab-icon"><span data-i18n="tab_about">Tentang</span>
+        </button>
+      </nav>
+
+      <section class="panel" data-panel="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> RURU COLLECTION</p>
+            <h2><span class="lang-id">Temukan pack favoritmu</span><span class="lang-en">Find your next favorite pack</span></h2>
+          </div>
+          <span class="section-count">01 / SHOP</span>
+        </div>
+
+        <section class="popular-section" id="popular-section" aria-labelledby="popular-title">
+          <div class="subsection-heading">
+            <div>
+              <p class="mini-kicker"><span class="mini-kicker-dot"></span><span class="lang-id">PILIHAN PEMBELI</span><span class="lang-en">COMMUNITY PICKS</span></p>
+              <h3 id="popular-title"><span class="lang-id">Pack Terpopuler</span><span class="lang-en">Most Popular Packs</span></h3>
+            </div>
+            <span class="popular-hint"><span class="lang-id">Geser</span><span class="lang-en">Swipe</span> <span aria-hidden="true">↔</span></span>
+          </div>
+          <div id="popular-list" class="popular-track" aria-label="Most popular packs"></div>
+        </section>
+
+        <div class="catalog-tools">
+          <div class="category-heading">
+            <span class="eyebrow-line"></span>
+            <span class="lang-id">KATEGORI</span><span class="lang-en">CATEGORIES</span>
+          </div>
+          <div class="filter-row" role="group" aria-label="Filter packs">
+            <button type="button" class="filter-button store-filter is-active" data-filter="premium" aria-pressed="true">
+              <span class="filter-icon-wrap"><img src="img/icons/store.png" alt="" class="filter-icon"></span>
+              <span data-i18n="filter_premium">Store</span>
+            </button>
+            <button type="button" class="filter-button free-filter" data-filter="free" aria-pressed="false">
+              <span class="filter-icon-wrap"><img src="img/icons/free.png" alt="" class="filter-icon"></span>
+              <span data-i18n="filter_free">Free</span>
+            </button>
+          </div>
+        </div>
+
+        <label class="search-box" for="pack-search">
+          <span class="search-symbol" aria-hidden="true">⌕</span>
+          <input id="pack-search" type="search" autocomplete="off" spellcheck="false" placeholder="Cari nama pack..." aria-label="Search packs">
+          <span class="search-shortcut" aria-hidden="true">⌕</span>
+        </label>
+
+        <div class="list-heading">
+          <h3><span class="lang-id">Koleksi Pack</span><span class="lang-en">Pack Collection</span></h3>
+          <span id="result-count" class="result-count"></span>
+        </div>
+        <div id="pack-list" class="pack-grid" aria-live="polite"></div>
+        <p id="no-results" class="no-results" hidden><span class="lang-id">Pack tidak ditemukan. Coba kata kunci lain.</span><span class="lang-en">No packs found. Try another keyword.</span></p>
+        <div class="shop-note">
+          <img src="img/icons/info.png" alt="" class="note-icon-img">
+          <span class="lang-id">Semua pembelian dan unduhan dibuka melalui halaman detail pack.</span>
+          <span class="lang-en">Purchases and downloads are available on each pack's detail page.</span>
+        </div>
+      </section>
+
+      <section class="panel about-panel" data-panel="about" hidden>
+        <p class="eyebrow"><span class="eyebrow-line"></span> ABOUT THE STORE</p>
+        <h2>rurustore<span class="period">.</span></h2>
+        <p class="about-lead lang-id">Tempat untuk menemukan Minecraft texture pack dengan tampilan yang berbeda.</p>
+        <p class="about-lead lang-en">A place to find Minecraft texture packs with a different look and feel.</p>
+        <div class="about-divider"></div>
+        <div class="about-facts">
+          <div><span>01</span><strong>Texture Packs</strong><small class="lang-id">Koleksi premium dan gratis</small><small class="lang-en">Premium and free collection</small></div>
+          <div><span>02</span><strong>Direct Support</strong><small class="lang-id">Hubungi kami melalui WhatsApp</small><small class="lang-en">Reach us through WhatsApp</small></div>
+        </div>
+        <a class="about-contact" data-link="contact" href="#"><span class="lang-id">Hubungi Ruru Store</span><span class="lang-en">Contact Ruru Store</span><span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand"><span class="brand-mark small-mark">R</span><span data-site-name>rurustore</span></div>
+      <span>© 2026 rurustore</span>
+      <span class="footer-caption">BUILT FOR MINECRAFT PLAYERS</span>
+    </footer>
+  </div>
+  <script src="packs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
