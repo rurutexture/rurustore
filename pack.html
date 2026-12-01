@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>Pack Detail — RURUSTORE</title>
+  <link rel="stylesheet" href="style.css?v=20261201-fix3">
+</head>
+<body class="detail-page">
+  <div class="site-shell">
+    <header class="topbar detail-topbar">
+      <span class="topbar-spacer" aria-hidden="true"></span>
+      <div class="top-actions">
+        <div class="language-switch" aria-label="Language"><button type="button" data-lang="id" class="is-active" aria-pressed="true">ID</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+        <a class="back-link" href="index.html"><span>←</span><span data-i18n="back">Kembali</span></a>
+      </div>
+    </header>
+    <main class="detail-main">
+      <div class="detail-kicker"><span class="eyebrow-line"></span><span class="lang-id">DETAIL PRODUK</span><span class="lang-en">PRODUCT DETAILS</span></div>
+      <p id="d-notfound" hidden><span class="lang-id">Pack tidak ditemukan.</span><span class="lang-en">Pack not found.</span> <a href="index.html"><span class="lang-id">Kembali ke shop</span><span class="lang-en">Back to shop</span></a></p>
+      <article id="d-content" class="detail-layout" hidden>
+        <section class="detail-gallery">
+          <div class="detail-image-frame"><div id="d-main-wrap" class="detail-main-media"></div></div>
+          <div id="d-thumbs" class="detail-thumbnails" hidden></div>
+          <div class="gallery-caption"><span>RURUSTORE / PREVIEW</span><span>IMAGE &amp; VIDEO GALLERY</span></div>
+        </section>
+        <section class="detail-info">
+          <span id="d-badge" class="pack-badge is-premium">PREMIUM</span>
+          <p id="d-kind" class="detail-kind">Texture Pack</p>
+          <h1 id="d-name">Pack name</h1>
+          <div id="d-price" class="price-stack detail-price"></div>
+          <p id="d-desc" class="detail-description"></p>
+          <div class="spec-list">
+            <div><span data-i18n="label_version">Versi</span><strong id="d-version">1.21</strong></div>
+            <div><span data-i18n="label_resolution">Resolusi</span><strong id="d-resolution">16x</strong></div>
+            <div><span data-i18n="label_platform">Platform</span><strong id="d-platform">Java</strong></div>
+          </div>
+          <button id="d-action" class="detail-action is-premium" type="button">Pesan</button>
+          <p class="detail-hint"><span>↗</span><span id="d-hint-id" class="lang-id">Kamu akan diarahkan ke WhatsApp atau Discord.</span><span id="d-hint-en" class="lang-en">You'll be redirected to WhatsApp or Discord.</span></p>
+          <a class="back-to-shop" href="index.html">← <span class="lang-id">Kembali ke shop</span><span class="lang-en">Back to shop</span></a>
+        </section>
+      </article>
+    </main>
+  </div>
+
+  <div class="order-modal" id="order-modal" hidden>
+    <div class="order-modal-backdrop" data-close-order></div>
+    <section class="order-dialog" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+      <button class="modal-close" type="button" aria-label="Close" data-close-order>×</button>
+      <p class="modal-kicker">RURUSTORE / ORDER</p>
+      <h2 id="order-modal-title"><span class="lang-id">Pilih cara pesan</span><span class="lang-en">Choose how to order</span></h2>
+      <p id="order-modal-pack" class="modal-pack-name"></p>
+      <div class="order-options">
+        <a id="order-whatsapp" class="order-option whatsapp-button" href="#" target="_blank" rel="noopener">
+          <img src="img/icons/whatsapp.png?v=20261201-fix3" alt="" onerror="this.hidden=true"><span>WhatsApp</span><span class="option-arrow">↗</span>
+        </a>
+        <a id="order-discord" class="order-option discord-button" href="#" target="_blank" rel="noopener">
+          <img src="img/icons/discord.png" alt=""><span>Discord</span><span class="option-arrow">↗</span>
+        </a>
+      </div>
+      <p class="modal-note"><span class="lang-id">Kamu akan diarahkan ke platform yang dipilih.</span><span class="lang-en">You'll be redirected to your selected platform.</span></p>
+    </section>
+  </div>
+
+  <script src="packs.js?v=20261201-fix3"></script>
+  <script src="app.js?v=20261201-fix3"></script>
+</body>
+</html>
