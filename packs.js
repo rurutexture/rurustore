@@ -1,13 +1,13 @@
 /* ===== KONFIGURASI RURUSTORE (edit di sini) ===== */
 window.SITE = {
   name: "RURUSTORE",
-  orderNumber: "6281234567890", // nomor WhatsApp untuk pesan, format 62xxxxxxxxxx
+  orderNumber: "6285266624714", // nomor WhatsApp untuk pesan, format 62xxxxxxxxxx
   links: {
     "wa-group": "https://chat.whatsapp.com/ISI_LINK_GRUP",
     discord: "https://discord.gg/ISI_LINK",
-    tiktok: "https://www.tiktok.com/@ISI_USERNAME",
+    tiktok: "https://www.tiktok.com/@rurutextures",
     youtube: "https://www.youtube.com/@ISI_CHANNEL",
-    contact: "https://wa.me/6281234567890"
+    contact: "https://wa.me/6285266624714"
   }
 };
 
@@ -31,6 +31,7 @@ window.PACKS = [
     kind: "Texture Pack",
     name: "RED - Dark Premium V2",
     price: 10000,
+    originalPrice: 20000,
     desc: {
       id: "Tema gelap dengan aksen merah. Pedang, armor, dan item punya warna yang tegas.",
       en: "Dark theme with red accents. Swords, armor, and items have bold colors."
@@ -61,14 +62,14 @@ window.PACKS = [
     type: "free",
     buyers: 0,
     kind: "Texture Pack",
-    name: "Texture Gratis",
+    name: "rurut free",
     desc: {
-      id: "Texture pack gratis buat dicoba.",
-      en: "A free texture pack to try out."
+      id: "texture kece.",
+      en: "cool shi texture."
     },
     version: "1.21",
     resolution: "16x",
-    platform: "Java",
+    platform: "Bedrock & Bedrock",
     downloadUrl: "https://www.mediafire.com/file/ISI_LINK",
     previews: ["img/free-1.jpg"]
   }
