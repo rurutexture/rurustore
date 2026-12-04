@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="RURUSTORE — Minecraft resource packs.">
+  <title>RURUSTORE — Minecraft Texture Packs</title>
+  <link rel="stylesheet" href="style.css?v=20261204-filesize1">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <span class="topbar-spacer" aria-hidden="true"></span>
+      <div class="top-actions">
+        <div class="language-switch" aria-label="Language">
+          <button type="button" data-lang="id" class="is-active" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section" aria-label="RURUSTORE">
+        <section class="profile-card">
+          <div class="banner-wrap">
+            <img class="banner-image" src="img/banner.png?v=20261204-filesize1" alt="RURUSTORE banner">
+            <div class="title-stage">
+              <img class="site-title-image" src="img/title.png?v=20261204-filesize1" alt="RURU STORE">
+            </div>
+          </div>
+          <div class="profile-content">
+            <img class="avatar-image" src="img/icons/profil.png" alt="RURUSTORE profile">
+            <div class="profile-copy">
+              <h1 data-site-name>RURUSTORE</h1>
+            </div>
+            <div class="profile-links">
+              <a class="social-button whatsapp-button" data-link="wa-group" href="#">
+                <img src="img/icons/whatsapp.png?v=20261204-filesize1" alt="" class="social-icon-img" onerror="this.hidden=true"> WhatsApp
+              </a>
+              <a class="social-button discord-button" data-link="discord" href="#">
+                <img src="img/icons/discord.png?v=20261204-filesize1" alt="" class="social-icon-img" onerror="this.hidden=true"> Discord
+              </a>
+              <div class="more-wrap">
+                <button class="icon-button" id="more-btn" type="button" aria-label="More links" aria-expanded="false" aria-controls="more-menu">•••</button>
+                <nav class="more-menu" id="more-menu" aria-label="More links" hidden>
+                  <a data-link="youtube" href="#"><img src="img/icons/youtube.png" alt=""><span>YouTube</span><span class="menu-arrow">↗</span></a>
+                  <a data-link="tiktok" href="#"><img src="img/icons/tiktok.png" alt=""><span>TikTok</span><span class="menu-arrow">↗</span></a>
+                  <a data-link="contact" href="#"><img src="img/icons/contact.png" alt=""><span class="lang-id">Kontak</span><span class="lang-en">Contact</span><span class="menu-arrow">↗</span></a>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <nav class="main-tabs" aria-label="Main navigation">
+        <button type="button" data-tab="shop" class="tab-button is-active" aria-selected="true">
+          <img src="img/icons/store.png" alt="" class="tab-icon"><span data-i18n="tab_shop">Shop</span>
+        </button>
+        <button type="button" data-tab="about" class="tab-button" aria-selected="false">
+          <img src="img/icons/info.png" alt="" class="tab-icon"><span data-i18n="tab_about">Tentang</span>
+        </button>
+      </nav>
+
+      <section class="panel" data-panel="shop">
+        <section class="popular-section" id="popular-section" aria-labelledby="popular-title">
+          <div class="subsection-heading">
+            <h3 id="popular-title"><span class="lang-id">Popular</span><span class="lang-en">Popular</span></h3>
+          </div>
+          <div id="popular-list" class="popular-track" aria-label="Most popular packs"></div>
+        </section>
+
+        <div class="catalog-tools">
+          <div class="filter-row" role="group" aria-label="Filter packs">
+            <button type="button" class="filter-button store-filter is-active" data-filter="premium" aria-pressed="true">
+              <span class="filter-icon-wrap"><img src="img/icons/premium.png" alt="" class="filter-icon"></span>
+              <span data-i18n="filter_premium">Premium</span>
+            </button>
+            <button type="button" class="filter-button free-filter" data-filter="free" aria-pressed="false">
+              <span class="filter-icon-wrap"><img src="img/icons/free.png" alt="" class="filter-icon"></span>
+              <span data-i18n="filter_free">Free</span>
+            </button>
+          </div>
+        </div>
+
+        <label class="search-box" for="pack-search">
+          <span class="search-symbol" aria-hidden="true">⌕</span>
+          <input id="pack-search" type="search" autocomplete="off" spellcheck="false" placeholder="Cari nama pack..." aria-label="Search packs">
+        </label>
+
+        <div class="list-heading">
+          <h3><span class="lang-id">Semua Pack</span><span class="lang-en">All Packs</span></h3>
+        </div>
+        <p id="pack-data-status" class="pack-data-status" role="status" hidden></p>
+        <div id="pack-list" class="pack-grid" aria-live="polite"></div>
+        <p id="no-results" class="no-results" hidden><span class="lang-id">Pack tidak ditemukan. Coba kata kunci lain.</span><span class="lang-en">No packs found. Try another keyword.</span></p>
+      </section>
+
+      <section class="panel about-panel" data-panel="about" hidden>
+        <h2>RURUSTORE<span class="period">.</span></h2>
+        <p class="about-lead lang-id">Buka halaman ini menggunakan browser mu.</p>
+        <p class="about-lead lang-en">Open this page using your browser.</p>
+        <div class="about-divider"></div>
+        <a class="about-contact" data-link="contact" href="#"><span class="lang-id">Hubungi RURUSTORE</span><span class="lang-en">Contact RURUSTORE</span><span>↗</span></a>
+      </section>
+    </main>
+
+  </div>
+
+  <div class="order-modal" id="order-modal" hidden>
+    <div class="order-modal-backdrop" data-close-order></div>
+    <section class="order-dialog" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+      <button class="modal-close" type="button" aria-label="Close" data-close-order>×</button>
+      <h2 id="order-modal-title"><span class="lang-id">Pilih cara pesan</span><span class="lang-en">Choose how to order</span></h2>
+      <p id="order-modal-pack" class="modal-pack-name"></p>
+      <div class="order-options">
+        <a id="order-whatsapp" class="order-option whatsapp-button" href="#" target="_blank" rel="noopener">
+          <img src="img/icons/whatsapp.png" alt=""><span>WhatsApp</span><span class="option-arrow">↗</span>
+        </a>
+        <a id="order-discord" class="order-option discord-button" href="#" target="_blank" rel="noopener">
+          <img src="img/icons/discord.png" alt=""><span>Discord</span><span class="option-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <script src="packs.js?v=20261204-filesize1"></script>
+  <script src="app.js?v=20261204-filesize1"></script>
+</body>
+</html>
