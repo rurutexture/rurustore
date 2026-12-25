@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="description" content="RURUSTORE — Minecraft resource & texture packs.">
+  <title>RURUSTORE — Minecraft Texture Packs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261225-discord-links">
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-avatar pixel-art" src="img/icons/profil.png" alt="RURUSTORE">
+        <span class="brand-name" data-site-name>RURUSTORE</span>
+      </a>
+
+      <nav class="main-tabs" aria-label="Main navigation">
+        <button type="button" data-tab="shop" class="tab-button is-active" aria-selected="true">
+          <img src="img/icons/store.png" alt="" class="tab-icon pixel-art">
+          <span data-i18n="tab_shop">Toko</span>
+        </button>
+        <button type="button" data-tab="about" class="tab-button" aria-selected="false">
+          <img src="img/icons/info.png" alt="" class="tab-icon pixel-art">
+          <span data-i18n="tab_about">Tentang</span>
+        </button>
+      </nav>
+
+      <div class="top-actions">
+        <div class="language-switch" aria-label="Language">
+          <button type="button" data-lang="id" class="is-active" aria-pressed="true">ID</button>
+          <span class="lang-sep">|</span>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <div class="top-socials" aria-label="Social media">
+          <a class="top-social-link" data-link="wa-group" href="#" title="WhatsApp Group" aria-label="WhatsApp Group">
+            <img src="img/icons/whatsapp.png" alt="">
+          </a>
+          <a class="top-social-link" data-link="discord" href="#" title="Discord" aria-label="Discord">
+            <img src="img/icons/discord.png" alt="">
+          </a>
+          <a class="top-social-link" data-link="tiktok" href="#" title="TikTok" aria-label="TikTok">
+            <img src="img/icons/tiktok.png" alt="">
+          </a>
+          <a class="top-social-link" data-link="youtube" href="#" title="YouTube" aria-label="YouTube">
+            <img src="img/icons/youtube.png" alt="">
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-shell">
+    <main>
+      <section class="hero-section" aria-label="RURUSTORE">
+        <div class="profile-card">
+          <div class="banner-wrap">
+            <img class="banner-image" src="img/banner.png" alt="" aria-hidden="true">
+            <video class="banner-video" autoplay muted loop playsinline preload="auto" poster="img/banner.png" aria-hidden="true">
+              <source src="img/banner.mp4" type="video/mp4">
+            </video>
+            <div class="banner-vignette" aria-hidden="true"></div>
+          </div>
+
+          <div class="profile-content">
+            <div class="avatar-frame">
+              <img class="avatar-image pixel-art" src="img/icons/profil.png" alt="RURUSTORE profile">
+            </div>
+            <div class="profile-copy">
+              <div class="profile-title-row">
+                <h1 data-site-name>RURUSTORE</h1>
+              </div>
+              <p class="profile-handle">@rurutextures • Bedrock &amp; Java Editions</p>
+            </div>
+            <div class="profile-links">
+              <a class="social-button whatsapp-button" data-link="wa-group" href="#">
+                <img src="img/icons/whatsapp.png" alt="" class="social-icon-img" onerror="this.hidden=true">
+                <span>WHATSAPP GROUP</span>
+              </a>
+              <a class="social-button discord-button" data-link="discord" href="#">
+                <img src="img/icons/discord.png" alt="" class="social-icon-img" onerror="this.hidden=true">
+                <span>DISCORD PROFILE</span>
+              </a>
+              <div class="more-wrap">
+                <button class="icon-button" id="more-btn" type="button" aria-label="More links" aria-expanded="false" aria-controls="more-menu">•••</button>
+                <nav class="more-menu" id="more-menu" aria-label="More links" hidden>
+                  <a data-link="youtube" href="#"><img src="img/icons/youtube.png" alt=""><span>YouTube</span><span class="menu-arrow">↗</span></a>
+                  <a data-link="tiktok" href="#"><img src="img/icons/tiktok.png" alt=""><span>TikTok</span><span class="menu-arrow">↗</span></a>
+                  <a data-link="contact" href="#"><img src="img/icons/contact.png" alt=""><span class="lang-id">Kontak</span><span class="lang-en">Contact</span><span class="menu-arrow">↗</span></a>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" data-panel="shop">
+        <section class="popular-section" id="popular-section" aria-labelledby="popular-title">
+          <div class="subsection-heading">
+            <h3 id="popular-title">
+              <span class="heading-star" aria-hidden="true">★</span>
+              <span class="lang-id">POPULAR PACKS</span>
+              <span class="lang-en">POPULAR PACKS</span>
+            </h3>
+          </div>
+          <div id="popular-list" class="popular-track" aria-label="Most popular packs"></div>
+        </section>
+
+        <div class="catalog-bar">
+          <div class="filter-row" role="group" aria-label="Filter packs">
+            <button type="button" class="filter-button store-filter is-active" data-filter="premium" aria-pressed="true">
+              <img src="img/icons/premium.png" alt="" class="filter-icon pixel-art">
+              <span data-i18n="filter_premium">Premium</span>
+            </button>
+            <button type="button" class="filter-button free-filter" data-filter="free" aria-pressed="false">
+              <img src="img/icons/free.png" alt="" class="filter-icon pixel-art">
+              <span data-i18n="filter_free">Free</span>
+            </button>
+          </div>
+
+          <label class="search-box" for="pack-search">
+            <span class="search-symbol" aria-hidden="true">⌕</span>
+            <input id="pack-search" type="search" autocomplete="off" spellcheck="false" placeholder="Cari nama pack..." aria-label="Search packs">
+          </label>
+        </div>
+
+        <div class="list-heading">
+          <h3>
+            <span class="lang-id">KATALOG PACK</span>
+            <span class="lang-en">PACK CATALOG</span>
+          </h3>
+        </div>
+        <p id="pack-data-status" class="pack-data-status" role="status" hidden></p>
+        <div id="pack-list" class="pack-grid" aria-live="polite"></div>
+        <p id="no-results" class="no-results" hidden>
+          <span class="lang-id">Pack tidak ditemukan. Coba kata kunci lain.</span>
+          <span class="lang-en">No packs found. Try another keyword.</span>
+        </p>
+      </section>
+
+      <section class="panel about-panel" data-panel="about" hidden>
+        <div class="about-box">
+          <h2>RURUSTORE<span class="accent-dot">.</span></h2>
+          <p class="about-lead lang-id">Menyediakan texture pack Minecraft (Bedrock &amp; Java). Buka halaman ini menggunakan browser agar proses unduh dan pemesanan berjalan lancar</p>
+          <p class="about-source lang-id">dari @rurutextures</p>
+          <p class="about-lead lang-en">Providing Minecraft texture packs (Bedrock &amp; Java). Open this page in a browser to make downloads and orders work smoothly.</p>
+          <p class="about-source lang-en">from @rurutextures</p>
+          <div class="about-divider"></div>
+          <a class="about-contact" data-link="contact" href="#">
+            <span class="lang-id">HUBUNGI RURUSTORE</span>
+            <span class="lang-en">CONTACT RURUSTORE</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© RURUSTORE — MINECRAFT TEXTURE PACKS</span>
+    </footer>
+  </div>
+
+  <div class="order-modal" id="order-modal" hidden>
+    <div class="order-modal-backdrop" data-close-order></div>
+    <section class="order-dialog" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+      <button class="modal-close" type="button" aria-label="Close" data-close-order>×</button>
+      <h2 id="order-modal-title">
+        <span class="lang-id">PILIH CARA PESAN</span>
+        <span class="lang-en">CHOOSE HOW TO ORDER</span>
+      </h2>
+      <p id="order-modal-pack" class="modal-pack-name"></p>
+      <div class="order-options">
+        <a id="order-whatsapp" class="order-option whatsapp-button" href="#" target="_blank" rel="noopener">
+          <img src="img/icons/whatsapp.png" alt=""><span>WhatsApp</span><span class="option-arrow">↗</span>
+        </a>
+        <a id="order-discord" class="order-option discord-button" href="#" target="_blank" rel="noopener">
+          <img src="img/icons/discord.png" alt=""><span>Discord</span><span class="option-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <audio id="ui-click-audio" src="audio/click.ogg" preload="auto"></audio>
+  <script src="packs.js?v=20261225-discord-links"></script>
+  <script src="app.js?v=20261225-discord-links"></script>
+</body>
+</html>
